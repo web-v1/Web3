@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7fbf5">
+  <meta name="description" content="Protein Point — a health-focused café in Aloknagar, Kathmandu. Protein bowls, salads, sandwiches, overnight oats, shakes, coffee and healthier desserts. Good Food. Great Protein. Zero Guilt.">
+  <title>Protein Point | Good Food. Great Protein. Zero Guilt.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--green:#173f31;--green2:#245b43;--lime:#c8e66a;--cream:#f7fbf5;--ink:#17251d;--muted:#66736b;--line:#e4ece2;--white:#fff;--gold:#e5b94e;--shadow:0 18px 50px rgba(25,62,43,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}button,input{font:inherit}.container{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topbar{background:var(--green);color:#e9f5e9;font-size:13px}.topbar .container{display:flex;justify-content:space-between;gap:14px;padding:9px 0;flex-wrap:wrap}.topbar strong{color:var(--lime)}
+    header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);backdrop-filter:blur(14px);border-bottom:1px solid rgba(23,63,49,.08)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;min-width:210px}.brand-mark{width:45px;height:45px;border-radius:15px;background:var(--green);color:var(--lime);display:grid;place-items:center;font-family:Manrope;font-weight:900;font-size:25px;box-shadow:0 7px 18px #173f312b}.brand-name{font:900 20px Manrope;letter-spacing:-.8px;color:var(--green);line-height:1.05}.brand-name small{display:block;font:800 9px "DM Sans";letter-spacing:3px;color:#829184;margin-top:4px}.navlinks{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:800;color:#405349}.navlinks a:hover{color:#4b8a52}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:999px;background:var(--green);color:white;font-weight:800;font-size:13px;transition:.2s;border:0;cursor:pointer}.nav-cta:hover,.btn:hover{background:#2b684c;transform:translateY(-2px)}.menu-toggle{display:none;border:0;background:#edf4ec;border-radius:12px;padding:10px;color:var(--green)}
+    .hero{padding:62px 0 76px;position:relative;overflow:hidden;background:radial-gradient(circle at 90% 12%,#e7f3cf 0,transparent 25%),linear-gradient(135deg,#f8fcf6,#eff7ed 55%,#fff)}.hero:before{content:"";position:absolute;width:430px;height:430px;border:1px solid #dbe9d5;border-radius:50%;right:-150px;bottom:-240px}.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:54px;position:relative}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid #dce9d6;background:#fff;border-radius:99px;padding:8px 14px;color:var(--green2);font-size:11px;font-weight:900;letter-spacing:1.6px;text-transform:uppercase}.dot{width:8px;height:8px;background:#91bd4e;border-radius:50%;box-shadow:0 0 0 4px #eaf4dc}.hero h1{font:900 clamp(43px,6vw,72px)/1.04 Manrope;letter-spacing:-3.4px;color:var(--green);margin:22px 0 18px}.hero h1 span{color:#7eaa45}.hero p{font-size:17px;color:#5d6e62;max-width:570px;margin:0 0 27px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn-light{background:#fff;color:var(--green);border:1px solid #dce8da}.hero-points{display:flex;gap:24px;flex-wrap:wrap;margin-top:32px;color:#526358;font-size:12px;font-weight:800}.hero-points span{display:flex;align-items:center;gap:7px}.check{color:#6d9d3c;font-size:17px}.hero-visual{position:relative;min-height:480px}.hero-main{position:absolute;inset:0 42px 25px 25px;border-radius:34px;overflow:hidden;box-shadow:var(--shadow);transform:rotate(1.2deg)}.hero-main img{height:100%;min-height:455px}.hero-float{position:absolute;right:0;bottom:0;width:190px;padding:10px;background:white;border-radius:22px;box-shadow:var(--shadow);transform:rotate(-3deg)}.hero-float img{height:145px;border-radius:15px}.hero-float b{display:block;padding:9px 5px 3px;color:var(--green);font:800 13px Manrope}.round-stamp{position:absolute;left:-5px;top:25px;width:100px;height:100px;border-radius:50%;background:var(--lime);color:var(--green);display:grid;place-items:center;text-align:center;font:900 12px/1.3 Manrope;transform:rotate(-12deg);box-shadow:0 10px 25px #173f3122}
+    .trust-strip{background:var(--green);color:white}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:22px 0;gap:16px}.trust-item{display:flex;align-items:center;justify-content:center;gap:10px;font-size:13px;font-weight:800}.trust-item i{font-style:normal;color:var(--lime);font-size:21px}
+    section{padding:84px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 40px}.kicker{color:#6c9843;font-size:11px;font-weight:900;letter-spacing:2.2px;text-transform:uppercase}.section-head h2{font:900 clamp(30px,4vw,44px)/1.15 Manrope;color:var(--green);letter-spacing:-1.8px;margin:10px 0 12px}.section-head p{color:var(--muted);margin:0;font-size:15px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-photo{position:relative}.about-photo img{height:480px;border-radius:28px;box-shadow:var(--shadow)}.photo-tag{position:absolute;left:20px;bottom:20px;background:white;padding:13px 18px;border-radius:15px;color:var(--green);font-weight:900;box-shadow:var(--shadow)}.about-copy h2{font:900 38px/1.14 Manrope;letter-spacing:-1.7px;color:var(--green);margin:12px 0 17px}.about-copy p{color:#627066;font-size:15px}.about-list{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:25px}.about-list div{background:white;border:1px solid var(--line);padding:15px;border-radius:15px;font-size:13px;font-weight:800;color:#355442}.about-list span{display:block;color:#7aa34b;font-size:20px;margin-bottom:5px}
+    .features{background:#eef6ec}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:white;padding:25px;border:1px solid #e2ecdf;border-radius:20px;box-shadow:0 8px 24px #23472d08}.feature-icon{width:48px;height:48px;border-radius:15px;background:#edf6df;display:grid;place-items:center;font-size:24px}.feature h3{font:800 17px Manrope;color:var(--green);margin:15px 0 7px}.feature p{font-size:13px;color:var(--muted);margin:0}
+    .menu-section{background:#fff}.search-wrap{max-width:650px;margin:0 auto 27px;position:relative}.search-wrap input{width:100%;border:1px solid #dce8da;border-radius:999px;padding:17px 22px 17px 52px;outline:none;background:#f8fbf7;color:var(--ink);box-shadow:0 8px 22px #193d2a08}.search-wrap input:focus{border-color:#84a95d;box-shadow:0 0 0 4px #dceccf}.search-icon{position:absolute;left:20px;top:14px;font-size:19px;color:#6b806f}.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-bottom:32px}.filter{border:1px solid #dce8da;background:#f7faf5;color:#53665a;padding:9px 16px;border-radius:999px;font-size:12px;font-weight:800;cursor:pointer}.filter.active,.filter:hover{background:var(--green);border-color:var(--green);color:white}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.menu-card{border:1px solid #e7eee4;border-radius:19px;padding:23px;background:#fff;transition:.2s}.menu-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.menu-card .emoji{font-size:27px}.menu-card h3{font:800 17px Manrope;color:var(--green);margin:11px 0 6px}.menu-card p{font-size:13px;color:var(--muted);margin:0}.menu-card small{display:inline-block;margin-top:13px;color:#719348;background:#f0f7e7;padding:5px 10px;border-radius:99px;font-size:10px;font-weight:900;letter-spacing:.5px}.no-results{display:none;text-align:center;color:var(--muted);padding:25px}
+    .gallery{background:#f2f7ef}.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:14px}.gallery-item{overflow:hidden;border-radius:19px;position:relative;background:#dce7d8}.gallery-item img{height:100%;transition:transform .5s}.gallery-item:hover img{transform:scale(1.06)}.gallery-item:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#14281c88)}.gallery-item span{position:absolute;z-index:1;bottom:14px;left:16px;color:white;font-weight:800;font-size:13px}.gallery-item.tall{grid-row:span 2}.gallery-item.wide{grid-column:span 2}
+    .story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.story-card{border-radius:20px;background:white;border:1px solid var(--line);overflow:hidden}.story-card img{height:205px}.story-card div{padding:20px}.story-card h3{font:800 17px Manrope;color:var(--green);margin:0 0 7px}.story-card p{font-size:13px;color:var(--muted);margin:0}
+    .quote-band{background:var(--green);color:white;text-align:center;padding:68px 20px}.quote-band .quote{font:900 clamp(28px,4vw,44px)/1.2 Manrope;letter-spacing:-1.4px}.quote-band p{color:#d2e2d3;margin:12px 0 0;font-size:13px;letter-spacing:2px;font-weight:800}
+    .visit-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:35px;align-items:stretch}.visit-info{background:white;border:1px solid var(--line);border-radius:24px;padding:30px}.visit-info h2{font:900 31px Manrope;color:var(--green);letter-spacing:-1px;margin:7px 0 10px}.visit-info>p{color:var(--muted);font-size:14px}.contact-row{display:flex;gap:13px;align-items:flex-start;padding:17px 0;border-bottom:1px solid var(--line)}.contact-row:last-of-type{border:0}.contact-icon{width:42px;height:42px;border-radius:13px;background:#edf6e5;display:grid;place-items:center;font-size:20px;flex-shrink:0}.contact-row b{display:block;color:var(--green);font-size:13px}.contact-row span,.contact-row a{font-size:13px;color:#65756a}.visit-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.map-box{border-radius:24px;overflow:hidden;min-height:420px;background:#e5eee2;border:1px solid var(--line);position:relative}.map-box iframe{width:100%;height:100%;min-height:420px;border:0}.faq{background:#f1f7ef}.faq-list{max-width:820px;margin:auto}.faq details{background:white;border:1px solid var(--line);border-radius:15px;padding:17px 20px;margin:10px 0}.faq summary{font-weight:800;color:var(--green);cursor:pointer}.faq details p{color:var(--muted);font-size:14px;margin:12px 0 0}
+    footer{background:#112f24;color:#dce9df;padding:52px 0 22px}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:35px}.footer-brand{font:900 26px Manrope;color:white}.footer-grid p{font-size:13px;color:#b8c9bc;max-width:360px}.footer-grid h4{font:800 14px Manrope;color:var(--lime);margin:4px 0 15px}.footer-links{display:grid;gap:9px;font-size:13px;color:#c5d4c9}.footer-links a:hover{color:var(--lime)}.copyright{border-top:1px solid #ffffff20;margin-top:35px;padding-top:19px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:11px;color:#9fb4a5}
+    .floating{position:fixed;right:20px;bottom:22px;z-index:80;display:flex;flex-direction:column;gap:11px}.float-btn{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:white;box-shadow:0 8px 25px #0003;transition:.2s;border:3px solid white}.float-btn:hover{transform:translateY(-3px) scale(1.04)}.float-btn svg{width:26px;height:26px;fill:currentColor}.whatsapp{background:#20bd65}.call{background:var(--green)}
+    @media(max-width:900px){.navlinks{gap:13px}.navlinks a{font-size:12px}.hero-grid{gap:25px}.menu-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-columns:repeat(3,1fr)}.feature-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:700px){.container{width:min(100% - 30px,560px)}.topbar .container{justify-content:center;text-align:center}.nav{height:68px}.brand{min-width:0}.brand-name{font-size:18px}.menu-toggle{display:block}.nav-cta{display:none}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:white;padding:18px 22px 22px;box-shadow:0 15px 20px #173f3118;flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}.hero{padding:42px 0 55px}.hero-grid{grid-template-columns:1fr}.hero h1{font-size:49px;letter-spacing:-2.5px}.hero p{font-size:15px}.hero-visual{min-height:370px;margin:10px 0 0}.hero-main{inset:0 32px 18px 15px}.hero-main img{min-height:350px}.hero-float{width:145px}.hero-float img{height:105px}.round-stamp{width:80px;height:80px;font-size:10px}.trust-grid{grid-template-columns:1fr 1fr;padding:18px 0}.trust-item{justify-content:flex-start;font-size:11px}.trust-item i{font-size:18px}section{padding:62px 0}.section-head{margin-bottom:30px}.about-grid,.visit-grid{grid-template-columns:1fr;gap:28px}.about-photo img{height:340px}.about-copy h2{font-size:32px}.about-list{gap:9px}.about-list div{padding:12px;font-size:12px}.feature-grid,.menu-grid{grid-template-columns:1fr 1fr;gap:11px}.feature{padding:18px}.feature h3{font-size:15px}.feature p,.menu-card p{font-size:12px}.menu-card{padding:16px}.menu-card h3{font-size:15px}.gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px;gap:9px}.gallery-item.wide{grid-column:span 2}.story-grid{grid-template-columns:1fr}.story-card img{height:220px}.map-box,.map-box iframe{min-height:330px}.visit-info{padding:22px}.footer-grid{grid-template-columns:1fr 1fr;gap:25px}.footer-grid>div:first-child{grid-column:span 2}.floating{right:13px;bottom:15px}.float-btn{width:53px;height:53px}}
+    @media(max-width:390px){.hero h1{font-size:43px}.feature-grid,.menu-grid{grid-template-columns:1fr}.hero-actions .btn{width:100%}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>🥗 Fresh choices. Balanced meals. Everyday energy.</span><span><strong>Alok Tara Marg, Kathmandu</strong> &nbsp;·&nbsp; Call: +977 971-4568765</span></div></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Protein Point home"><span class="brand-mark">P</span><span class="brand-name">PROTEIN POINT<small>GOOD FOOD · ZERO GUILT</small></span></a>
+      <nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#about">About Us</a><a href="#menu">Our Menu</a><a href="#gallery">Gallery</a><a href="#experience">Why Protein Point</a><a href="#location">Location</a></nav>
+      <a class="nav-cta" href="https://wa.me/9779714568765" target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><i class="dot"></i> HEALTHY EATING, MADE DELICIOUS</span>
+          <h1>Eat Better.<br><span>Feel Stronger.</span></h1>
+          <p>Welcome to <b>Protein Point</b> — a health-focused café in Aloknagar, Kathmandu, created for people who want food that is both nutritious and satisfying.</p>
+          <div class="hero-actions"><a class="btn" href="#menu">Explore Our Menu <span>→</span></a><a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&query=Protein+Point+Alok+Tara+Marg+Kathmandu" target="_blank" rel="noopener">Find Our Café ↗</a></div>
+          <div class="hero-points"><span><b class="check">✓</b> Protein-focused choices</span><span><b class="check">✓</b> Fresh & satisfying</span><span><b class="check">✓</b> Everyday-friendly</span></div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-main"><img src="assets/fresh-salad-selection.jpg" alt="Fresh colorful salad bowls at Protein Point"></div>
+          <div class="round-stamp">GOOD FOOD<br>GREAT PROTEIN<br>ZERO GUILT</div>
+          <div class="hero-float"><img src="assets/overnight-oats.jpg" alt="Overnight oats topped with fruit"><b>A fresh start, in every bowl</b></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip"><div class="container trust-grid"><div class="trust-item"><i>🥑</i> Balanced food choices</div><div class="trust-item"><i>💪</i> Protein-minded menu</div><div class="trust-item"><i>🥗</i> Colorful fresh bowls</div><div class="trust-item"><i>☕</i> Café favourites</div></div></div>
+
+    <section id="about"><div class="container about-grid">
+      <div class="about-photo"><img src="assets/cafe-interior.jpg" alt="Welcoming Protein Point café interior"><div class="photo-tag">A better kind of café experience ✨</div></div>
+      <div class="about-copy"><span class="kicker">A LITTLE ABOUT US</span><h2>Nutrition and taste, on the same plate.</h2>
+        <p><b>Protein Point</b> is a health-focused café in Aloknagar, Kathmandu, created for people who want food that is both nutritious and satisfying.</p>
+        <p>Our menu features protein bowls, salads, sandwiches, overnight oats, protein shakes, coffee and healthier desserts, with a focus on balanced meals and higher-protein choices for everyday eating.</p>
+        <p>Whether you're looking for a quick meal, post-workout nutrition or a better alternative to typical fast food, Protein Point brings together taste, convenience and nutrition in one place.</p>
+        <div class="about-list"><div><span>🥗</span>Fresh, colourful meals</div><div><span>💚</span>Balanced food options</div><div><span>⚡</span>Quick café favourites</div><div><span>🍓</span>Feel-good treats</div></div>
+      </div>
+    </div></section>
+
+    <section class="features" id="experience"><div class="container"><div class="section-head"><span class="kicker">THE PROTEIN POINT DIFFERENCE</span><h2>Good food for your everyday rhythm.</h2><p>From a nourishing start to a satisfying break, find café favourites that make balanced eating feel simple and enjoyable.</p></div>
+      <div class="feature-grid">
+        <article class="feature"><div class="feature-icon">💪</div><h3>Protein-minded choices</h3><p>Explore higher-protein options and satisfying combinations made for everyday food lovers.</p></article>
+        <article class="feature"><div class="feature-icon">🥬</div><h3>Colourful ingredients</h3><p>Enjoy bowls and salads with a mix of textures, colours and flavours in every serving.</p></article>
+        <article class="feature"><div class="feature-icon">🥣</div><h3>Breakfast made better</h3><p>Discover overnight oats and wholesome bowl ideas for a delicious start to your day.</p></article>
+        <article class="feature"><div class="feature-icon">🥤</div><h3>Refreshing café sips</h3><p>Pair your meal with a shake, coffee or a refreshing drink for your café break.</p></article>
+        <article class="feature"><div class="feature-icon">🍫</div><h3>Feel-good desserts</h3><p>Make room for a sweet finish with dessert options that fit the café's feel-good spirit.</p></article>
+        <article class="feature"><div class="feature-icon">🪴</div><h3>A welcoming space</h3><p>Settle in, enjoy your food and take a comfortable break at our Kathmandu café.</p></article>
+      </div>
+    </div></section>
+
+    <section class="menu-section" id="menu"><div class="container">
+      <div class="section-head"><span class="kicker">FIND YOUR FAVOURITE</span><h2>Explore the Protein Point menu.</h2><p>Search by food or category to discover the kind of café meal you're in the mood for. Ask us for today's availability and prices.</p></div>
+      <div class="search-wrap"><span class="search-icon">⌕</span><input id="menuSearch" type="search" placeholder="Search bowls, salads, oats, shakes, coffee..." aria-label="Search menu items"></div>
+      <div class="filters" id="filters"><button class="filter active" data-filter="all">All Favourites</button><button class="filter" data-filter="bowls">Protein Bowls</button><button class="filter" data-filter="salads">Salads</button><button class="filter" data-filter="breakfast">Breakfast</button><button class="filter" data-filter="drinks">Drinks</button><button class="filter" data-filter="desserts">Desserts</button><button class="filter" data-filter="snacks">Snacks</button></div>
+      <div class="menu-grid" id="menuGrid">
+        <article class="menu-card" data-category="bowls" data-search="protein bowl balanced meal rice vegetables protein"><span class="emoji">🍲</span><h3>Protein Power Bowls</h3><p>Balanced bowl-style meals with satisfying ingredients and protein-focused combinations.</p><small>PROTEIN BOWLS</small></article>
+        <article class="menu-card" data-category="salads" data-search="fresh garden salad greens tomato cucumber chickpea"><span class="emoji">🥗</span><h3>Fresh Garden Salads</h3><p>Fresh, colourful salad combinations with crisp vegetables and varied textures.</p><small>FRESH & COLOURFUL</small></article>
+        <article class="menu-card" data-category="salads" data-search="loaded salad egg potato tuna olives tomato"><span class="emoji">🥚</span><h3>Loaded Salad Bowls</h3><p>A hearty salad-style option with a mix of greens, vegetables and filling toppings.</p><small>SALAD FAVOURITE</small></article>
+        <article class="menu-card" data-category="snacks" data-search="sandwich quick meal cafe lunch"><span class="emoji">🥪</span><h3>Wholesome Sandwiches</h3><p>A convenient café choice for a quick bite or a simple, satisfying meal.</p><small>QUICK & EASY</small></article>
+        <article class="menu-card" data-category="breakfast" data-search="overnight oats banana pomegranate granola breakfast"><span class="emoji">🥣</span><h3>Overnight Oats</h3><p>A creamy breakfast bowl with fruit and crunchy toppings for a lovely start.</p><small>BREAKFAST PICK</small></article>
+        <article class="menu-card" data-category="drinks" data-search="protein shakes smoothie refreshing drink"><span class="emoji">🥤</span><h3>Protein Shakes</h3><p>A refreshing shake option to enjoy alongside your meal or as a café treat.</p><small>SHAKES & SMOOTHIES</small></article>
+        <article class="menu-card" data-category="drinks" data-search="coffee hot coffee cafe"><span class="emoji">☕</span><h3>Café Coffee</h3><p>Take a coffee break, catch up with friends or pair a cup with your favourite bite.</p><small>CAFÉ CLASSIC</small></article>
+        <article class="menu-card" data-category="desserts" data-search="healthier dessert brownie chocolate ice cream sweet"><span class="emoji">🍫</span><h3>Healthier Desserts</h3><p>A sweet café finish for when you're in the mood for something special.</p><small>SWEET FINISH</small></article>
+        <article class="menu-card" data-category="snacks" data-search="nachos snack sharing dip crunchy"><span class="emoji">🌮</span><h3>Café Snacks</h3><p>Snack-time favourites for sharing, relaxing and enjoying a little break.</p><small>LIGHT BITES</small></article>
+        <article class="menu-card" data-category="bowls" data-search="chicken rice bowl broccoli meal"><span class="emoji">🍚</span><h3>Balanced Meal Bowls</h3><p>Meal bowls inspired by the café's colourful plates and satisfying combinations.</p><small>HEARTY MEALS</small></article>
+        <article class="menu-card" data-category="salads" data-search="chickpea mediterranean salad pomegranate cucumber"><span class="emoji">🫒</span><h3>Chickpea & Veggie Mix</h3><p>A vibrant mix of vegetables and legumes for a fresh, flavourful option.</p><small>PLANT-INSPIRED</small></article>
+        <article class="menu-card" data-category="drinks" data-search="refreshing cooler iced drink mint"><span class="emoji">🍹</span><h3>Refreshing Coolers</h3><p>A cool, refreshing drink to complement your meal and café moment.</p><small>REFRESH & RELAX</small></article>
+      </div>
+      <div class="no-results" id="noResults">No matching menu items found. Try another search.</div>
+      <p style="text-align:center;color:#78877c;font-size:12px;margin:27px 0 0">Menu descriptions are for browsing. Please contact Protein Point to confirm current items, ingredients and prices.</p>
+    </div></section>
+
+    <section class="gallery" id="gallery"><div class="container"><div class="section-head"><span class="kicker">A LOOK INSIDE</span><h2>Fresh plates. Cosy corners. Café moments.</h2><p>Take a peek at the food and café atmosphere at Protein Point.</p></div>
+      <div class="gallery-grid">
+        <div class="gallery-item tall"><img src="assets/salad-bowl.jpg" alt="Egg and vegetable salad bowl"><span>Fresh salad bowl</span></div>
+        <div class="gallery-item"><img src="assets/overnight-oats.jpg" alt="Fruit topped overnight oats"><span>Overnight oats</span></div>
+        <div class="gallery-item"><img src="assets/healthy-dessert.jpg" alt="Chocolate dessert"><span>A sweet finish</span></div>
+        <div class="gallery-item"><img src="assets/refreshing-drink.jpg" alt="Refreshing café drink"><span>Refreshing sips</span></div>
+        <div class="gallery-item"><img src="assets/nachos-snack.jpg" alt="Nachos and dip"><span>Café snack time</span></div>
+        <div class="gallery-item wide"><img src="assets/protein-meal-bowls.jpg" alt="Selection of protein meal bowls"><span>Meal bowl selection</span></div>
+        <div class="gallery-item"><img src="assets/cafe-counter.jpg" alt="Protein Point café counter"><span>Our café counter</span></div>
+        <div class="gallery-item"><img src="assets/cafe-exterior.jpg" alt="Protein Point café entrance"><span>Visit Protein Point</span></div>
+      </div>
+    </div></section>
+
+    <section id="moments"><div class="container"><div class="section-head"><span class="kicker">MORE THAN A MEAL</span><h2>Make your café moment count.</h2><p>Whatever brings you in, there's a place for a delicious break at Protein Point.</p></div>
+      <div class="story-grid">
+        <article class="story-card"><img src="assets/overnight-oats.jpg" alt="Breakfast oats bowl"><div><h3>Start your day with a bowl</h3><p>Make breakfast a moment to look forward to with overnight oats and fresh toppings.</p></div></article>
+        <article class="story-card"><img src="assets/fresh-salad-selection.jpg" alt="Fresh colourful salads"><div><h3>Choose a fresh lunch</h3><p>Explore colourful salads and balanced bowl options when you want a satisfying meal.</p></div></article>
+        <article class="story-card"><img src="assets/cafe-interior.jpg" alt="Café seating area"><div><h3>Pause, sip and recharge</h3><p>Take a break, enjoy a coffee or shake and spend a little time in our café.</p></div></article>
+      </div>
+    </div></section>
+
+    <div class="quote-band"><div class="quote">“Good Food. Great Protein.<br>Zero Guilt.”</div><p>THE PROTEIN POINT WAY</p></div>
+
+    <section id="location"><div class="container"><div class="section-head"><span class="kicker">COME SAY HELLO</span><h2>Find Protein Point in Kathmandu.</h2><p>We'd love to welcome you. Reach out for menu information or directions before your visit.</p></div>
+      <div class="visit-grid">
+        <div class="visit-info"><span class="kicker">VISIT OUR CAFÉ</span><h2>Let's make it a good food day.</h2><p>Drop by Protein Point at Alok Tara Marg, Kathmandu, or contact us for more information.</p>
+          <div class="contact-row"><div class="contact-icon">📍</div><div><b>Our Location</b><span>Alok Tara Marg, Kathmandu, Bagmati Province, Nepal</span></div></div>
+          <div class="contact-row"><div class="contact-icon">📞</div><div><b>Phone</b><a href="tel:+9779714568765">+977 971-4568765</a></div></div>
+          <div class="contact-row"><div class="contact-icon">💬</div><div><b>WhatsApp</b><a href="https://wa.me/9779714568765" target="_blank" rel="noopener">+977 971-4568765 · Chat with us</a></div></div>
+          <div class="contact-row"><div class="contact-icon">🥗</div><div><b>What you'll find</b><span>Protein bowls · Salads · Oats · Shakes · Coffee · Desserts</span></div></div>
+          <div class="visit-actions"><a class="btn" href="https://wa.me/9779714568765" target="_blank" rel="noopener">WhatsApp Us ↗</a><a class="btn btn-light" href="tel:+9779714568765">Call Now</a></div>
+        </div>
+        <div class="map-box"><iframe title="Map showing Protein Point near Alok Tara Marg, Kathmandu" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Alok+Tara+Marg,+Kathmandu,+Nepal&output=embed"></iframe></div>
+      </div>
+    </div></section>
+
+    <section class="faq"><div class="container"><div class="section-head"><span class="kicker">QUICK INFORMATION</span><h2>Frequently asked questions.</h2><p>A few helpful details before you visit.</p></div>
+      <div class="faq-list">
+        <details><summary>Where is Protein Point located?</summary><p>Protein Point is located at Alok Tara Marg, Kathmandu, Bagmati Province, Nepal.</p></details>
+        <details><summary>What kind of food does Protein Point offer?</summary><p>The café's menu features protein bowls, salads, sandwiches, overnight oats, protein shakes, coffee and healthier desserts.</p></details>
+        <details><summary>Can I contact the café on WhatsApp?</summary><p>Yes. Use the WhatsApp buttons on this page to start a chat with +977 971-4568765.</p></details>
+        <details><summary>How can I check current menu prices?</summary><p>Call or message Protein Point directly to confirm current menu items, availability and prices.</p></details>
+        <details><summary>Is Protein Point suitable for a quick meal?</summary><p>The café is described as a place for quick meals, post-workout nutrition and alternatives to typical fast food.</p></details>
+      </div>
+    </div></section>
+  </main>
+
+  <footer><div class="container">
+    <div class="footer-grid">
+      <div><div class="footer-brand">PROTEIN POINT</div><p>A health-focused café in Aloknagar, Kathmandu, bringing together taste, convenience and nutrition in one place.</p><p><b style="color:#c8e66a">Good Food. Great Protein. Zero Guilt.</b></p></div>
+      <div><h4>EXPLORE</h4><div class="footer-links"><a href="#about">About Protein Point</a><a href="#menu">Explore Our Menu</a><a href="#gallery">Photo Gallery</a><a href="#experience">Why Protein Point</a><a href="#location">Find Our Location</a></div></div>
+      <div><h4>GET IN TOUCH</h4><div class="footer-links"><span>Alok Tara Marg, Kathmandu</span><a href="tel:+9779714568765">+977 971-4568765</a><a href="https://wa.me/9779714568765" target="_blank" rel="noopener">Chat on WhatsApp ↗</a><a href="https://www.google.com/maps/search/?api=1&query=Protein+Point+Alok+Tara+Marg+Kathmandu" target="_blank" rel="noopener">Open in Google Maps ↗</a></div></div>
+    </div>
+    <div class="copyright"><span>© <span id="year"></span> Protein Point. All rights reserved.</span><span>Made for good food days · Kathmandu, Nepal</span></div>
+  </div></footer>
+
+  <div class="floating" aria-label="Quick contact">
+    <a class="float-btn whatsapp" href="https://wa.me/9779714568765" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="WhatsApp">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.02 3.2A12.7 12.7 0 0 0 5.1 22.38L3.3 28.9l6.68-1.75A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-1.9 0-3.76-.5-5.4-1.45l-.39-.23-3.96 1.04 1.06-3.86-.25-.4a10.36 10.36 0 1 1 8.94 4.9Zm5.68-7.76c-.31-.16-1.86-.92-2.15-1.02-.29-.1-.5-.16-.7.16-.21.31-.81 1.02-.99 1.23-.18.2-.36.23-.67.08-.31-.16-1.32-.49-2.52-1.55-.93-.83-1.56-1.86-1.74-2.17-.18-.31-.02-.48.14-.64.14-.14.31-.36.46-.54.16-.18.21-.31.31-.52.1-.2.05-.38-.03-.54-.08-.15-.7-1.69-.96-2.31-.25-.6-.51-.52-.7-.53h-.6c-.2 0-.54.08-.83.39-.28.31-1.08 1.05-1.08 2.57s1.1 2.98 1.25 3.19c.15.2 2.17 3.31 5.26 4.64.74.32 1.32.51 1.77.65.74.23 1.42.2 1.95.12.6-.09 1.86-.76 2.12-1.49.26-.74.26-1.36.18-1.49-.08-.13-.28-.2-.59-.36Z"/></svg>
+    </a>
+    <a class="float-btn call" href="tel:+9779714568765" aria-label="Call Protein Point" title="Call">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z"/></svg>
+    </a>
+  </div>
+
+  <script>
+    const searchInput = document.getElementById('menuSearch');
+    const cards = [...document.querySelectorAll('.menu-card')];
+    const filters = [...document.querySelectorAll('.filter')];
+    const noResults = document.getElementById('noResults');
+    let activeCategory = 'all';
+    function filterMenu(){
+      const q = searchInput.value.trim().toLowerCase();
+      let visible = 0;
+      cards.forEach(card => {
+        const matchCategory = activeCategory === 'all' || card.dataset.category === activeCategory;
+        const matchText = (card.dataset.search + ' ' + card.innerText).toLowerCase().includes(q);
+        const show = matchCategory && matchText;
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      noResults.style.display = visible ? 'none' : 'block';
+    }
+    searchInput.addEventListener('input', filterMenu);
+    filters.forEach(btn => btn.addEventListener('click', () => {
+      filters.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeCategory = btn.dataset.filter;
+      filterMenu();
+    }));
+    const toggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('navlinks');
+    toggle.addEventListener('click', () => nav.classList.toggle('open'));
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
